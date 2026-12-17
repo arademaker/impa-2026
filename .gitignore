@@ -1,0 +1,11 @@
+.DS_Store
+/.lake
+_slides/
+lake.log
+*.pdf
+_roteiro.html
+*~
+
+# Material de trabalho (roteiros, discussões de estrutura), fora do
+# repositório público.
+/doc/

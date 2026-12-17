@@ -1,0 +1,45 @@
+name = "impa-2026"
+version = "0.1.0"
+defaultTargets = ["Aulas", "impa-2026"]
+
+# Minicurso "Introdução ao Lean: programas, teoremas e provas com IA",
+# gravado no IMPA (dez 2026 / jan 2027), 6 aulas. Os slides de cada aula são
+# documentos Verso (verso-slides), renderizados como decks reveal.js em
+# `_slides/aulaN/`; os blocos de vibe coding ficam em `Demos/AulaN/`.
+#
+# Pins do toolchain v4.37.0 (2026-12-14): verso-slides em `main` (SHA de
+# 2026-12-16), cslib e mathlib nas tags v4.37.0. verso-slides exige `verso`
+# de um `main` sem pin, então um `lake update` pode arrastar o projeto para
+# um toolchain mais novo: é o `lake-manifest.json` que congela as revisões
+# transitivas — mantenha-o versionado e NÃO rode `lake update`.
+[[require]]
+name = "verso-slides"
+git = "https://github.com/leanprover/verso-slides.git"
+rev = "5f66819b52a4f74b5a390d6be80954336597cd81"
+
+[[lean_lib]]
+name = "Aulas"
+# `Aulas/AulaN.lean`, um deck por aula.
+globs = ["Aulas", "Aulas.+"]
+
+[[lean_exe]]
+name = "impa-2026"
+root = "Main"
+
+# CSLib entra nas aulas 4–6 (janeiro). Pin pela SHA da tag v4.37.0,
+# cujo `lean-toolchain` é o que o verso-slides acima exige.
+[[require]]
+name = "cslib"
+scope = "leanprover"
+rev = "563b555c8d96cd552e9943adf7bf560801c12603"
+
+# Mathlib já chega transitivamente via cslib, mas sem um `[[require]]`
+# direto o Lake não dá prioridade às escolhas de versão da Mathlib para as
+# dependências compartilhadas com o verso (`plausible`, `Cli`, `batteries`);
+# elas ficariam em revisões antigas e `lake exe cache get` recusaria o
+# download, forçando compilar a Mathlib da fonte. Tem que ser o último
+# require do arquivo. A revisão é a que a cslib pina.
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "b19a33db3379b26e9dd8e640ee93c4f0548fca0a"

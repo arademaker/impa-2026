@@ -1,0 +1,65 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1100 430' width='1100' height='430' font-family='Helvetica Neue, Helvetica, Arial, sans-serif'>
+<line x1='70' x2='1080' y1='350.0' y2='350.0' stroke='#e2e8f0'/>
+<text x='62' y='355.0' text-anchor='end' font-size='15' fill='#334155'>0</text>
+<line x1='70' x2='1080' y1='302.9' y2='302.9' stroke='#e2e8f0'/>
+<text x='62' y='307.9' text-anchor='end' font-size='15' fill='#334155'>1.000</text>
+<line x1='70' x2='1080' y1='255.7' y2='255.7' stroke='#e2e8f0'/>
+<text x='62' y='260.7' text-anchor='end' font-size='15' fill='#334155'>2.000</text>
+<line x1='70' x2='1080' y1='208.6' y2='208.6' stroke='#e2e8f0'/>
+<text x='62' y='213.6' text-anchor='end' font-size='15' fill='#334155'>3.000</text>
+<line x1='70' x2='1080' y1='161.4' y2='161.4' stroke='#e2e8f0'/>
+<text x='62' y='166.4' text-anchor='end' font-size='15' fill='#334155'>4.000</text>
+<line x1='70' x2='1080' y1='114.3' y2='114.3' stroke='#e2e8f0'/>
+<text x='62' y='119.3' text-anchor='end' font-size='15' fill='#334155'>5.000</text>
+<line x1='70' x2='1080' y1='67.1' y2='67.1' stroke='#e2e8f0'/>
+<text x='62' y='72.1' text-anchor='end' font-size='15' fill='#334155'>6.000</text>
+<line x1='70' x2='1080' y1='20.0' y2='20.0' stroke='#e2e8f0'/>
+<text x='62' y='25.0' text-anchor='end' font-size='15' fill='#334155'>7.000</text>
+<rect x='83.7' y='340.1' width='44.7' height='9.9' fill='#b8c4cc'/>
+<text x='106.1' y='334.1' text-anchor='middle' font-size='14' font-weight='600' fill='#334155'>210</text>
+<text x='106.1' y='372' text-anchor='middle' font-size='15' fill='#334155'>T1</text>
+<rect x='155.8' y='337.5' width='44.7' height='12.5' fill='#b8c4cc'/>
+<text x='178.2' y='331.5' text-anchor='middle' font-size='14' font-weight='600' fill='#334155'>265</text>
+<text x='178.2' y='372' text-anchor='middle' font-size='15' fill='#334155'>T2</text>
+<rect x='228.0' y='333.4' width='44.7' height='16.6' fill='#b8c4cc'/>
+<text x='250.4' y='327.4' text-anchor='middle' font-size='14' font-weight='600' fill='#334155'>353</text>
+<text x='250.4' y='372' text-anchor='middle' font-size='15' fill='#334155'>T3</text>
+<rect x='300.1' y='327.9' width='44.7' height='22.1' fill='#b8c4cc'/>
+<text x='322.5' y='321.9' text-anchor='middle' font-size='14' font-weight='600' fill='#334155'>468</text>
+<text x='322.5' y='372' text-anchor='middle' font-size='15' fill='#334155'>T4</text>
+<rect x='372.3' y='325.8' width='44.7' height='24.2' fill='#b8c4cc'/>
+<text x='394.6' y='319.8' text-anchor='middle' font-size='14' font-weight='600' fill='#334155'>513</text>
+<text x='394.6' y='372' text-anchor='middle' font-size='15' fill='#334155'>T1</text>
+<rect x='444.4' y='325.8' width='44.7' height='24.2' fill='#b8c4cc'/>
+<text x='466.8' y='319.8' text-anchor='middle' font-size='14' font-weight='600' fill='#334155'>513</text>
+<text x='466.8' y='372' text-anchor='middle' font-size='15' fill='#334155'>T2</text>
+<rect x='516.6' y='322.6' width='44.7' height='27.4' fill='#b8c4cc'/>
+<text x='538.9' y='316.6' text-anchor='middle' font-size='14' font-weight='600' fill='#334155'>582</text>
+<text x='538.9' y='372' text-anchor='middle' font-size='15' fill='#334155'>T3</text>
+<rect x='588.7' y='312.9' width='44.7' height='37.1' fill='#b8c4cc'/>
+<text x='611.1' y='306.9' text-anchor='middle' font-size='14' font-weight='600' fill='#334155'>787</text>
+<text x='611.1' y='372' text-anchor='middle' font-size='15' fill='#334155'>T4</text>
+<rect x='660.8' y='308.9' width='44.7' height='41.1' fill='#0073A3'/>
+<text x='683.2' y='302.9' text-anchor='middle' font-size='14' font-weight='600' fill='#334155'>872</text>
+<text x='683.2' y='372' text-anchor='middle' font-size='15' fill='#334155'>T1</text>
+<rect x='733.0' y='304.4' width='44.7' height='45.6' fill='#0073A3'/>
+<text x='755.4' y='298.4' text-anchor='middle' font-size='14' font-weight='600' fill='#334155'>967</text>
+<text x='755.4' y='372' text-anchor='middle' font-size='15' fill='#334155'>T2</text>
+<rect x='805.1' y='279.1' width='44.7' height='70.9' fill='#0073A3'/>
+<text x='827.5' y='273.1' text-anchor='middle' font-size='14' font-weight='600' fill='#334155'>1.505</text>
+<text x='827.5' y='372' text-anchor='middle' font-size='15' fill='#334155'>T3</text>
+<rect x='877.3' y='249.0' width='44.7' height='101.0' fill='#0073A3'/>
+<text x='899.6' y='243.0' text-anchor='middle' font-size='14' font-weight='600' fill='#334155'>2.142</text>
+<text x='899.6' y='372' text-anchor='middle' font-size='15' fill='#334155'>T4</text>
+<rect x='949.4' y='175.9' width='44.7' height='174.1' fill='#0891b2'/>
+<text x='971.8' y='169.9' text-anchor='middle' font-size='14' font-weight='600' fill='#334155'>3.692</text>
+<text x='971.8' y='372' text-anchor='middle' font-size='15' fill='#334155'>T1</text>
+<rect x='1021.6' y='37.1' width='44.7' height='312.9' fill='#0891b2'/>
+<text x='1043.9' y='31.1' text-anchor='middle' font-size='14' font-weight='600' fill='#334155'>6.637</text>
+<text x='1043.9' y='372' text-anchor='middle' font-size='15' fill='#334155'>T2</text>
+<text x='214.3' y='394' text-anchor='middle' font-size='16' font-weight='600' fill='#334155'>2023</text>
+<text x='502.9' y='394' text-anchor='middle' font-size='16' font-weight='600' fill='#334155'>2024</text>
+<text x='791.4' y='394' text-anchor='middle' font-size='16' font-weight='600' fill='#334155'>2025</text>
+<text x='1007.9' y='394' text-anchor='middle' font-size='16' font-weight='600' fill='#334155'>2026</text>
+<text x='70' y='420' font-size='14' fill='#64748b'>Desenvolvedores que fizeram push em repositórios públicos de Lean, por trimestre (sem o agregado da UE). Fonte: GitHub Innovation Graph.</text>
+</svg>

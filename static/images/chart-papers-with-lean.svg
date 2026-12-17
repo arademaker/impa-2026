@@ -1,0 +1,69 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1100 430' width='1100' height='430' font-family='Helvetica Neue, Helvetica, Arial, sans-serif'>
+<line x1='60' x2='1080' y1='360.0' y2='360.0' stroke='#e2e8f0'/>
+<text x='52' y='365.0' text-anchor='end' font-size='15' fill='#334155'>0</text>
+<line x1='60' x2='1080' y1='303.3' y2='303.3' stroke='#e2e8f0'/>
+<text x='52' y='308.3' text-anchor='end' font-size='15' fill='#334155'>100</text>
+<line x1='60' x2='1080' y1='246.7' y2='246.7' stroke='#e2e8f0'/>
+<text x='52' y='251.7' text-anchor='end' font-size='15' fill='#334155'>200</text>
+<line x1='60' x2='1080' y1='190.0' y2='190.0' stroke='#e2e8f0'/>
+<text x='52' y='195.0' text-anchor='end' font-size='15' fill='#334155'>300</text>
+<line x1='60' x2='1080' y1='133.3' y2='133.3' stroke='#e2e8f0'/>
+<text x='52' y='138.3' text-anchor='end' font-size='15' fill='#334155'>400</text>
+<line x1='60' x2='1080' y1='76.7' y2='76.7' stroke='#e2e8f0'/>
+<text x='52' y='81.7' text-anchor='end' font-size='15' fill='#334155'>500</text>
+<line x1='60' x2='1080' y1='20.0' y2='20.0' stroke='#e2e8f0'/>
+<text x='52' y='25.0' text-anchor='end' font-size='15' fill='#334155'>600</text>
+<rect x='70.2' y='350.9' width='30.6' height='9.1' fill='#b8c4cc'/>
+<rect x='102.8' y='339.0' width='30.6' height='21.0' fill='#0891b2'/>
+<text x='118.1' y='333.0' text-anchor='middle' font-size='15' font-weight='600' fill='#0073A3'>37</text>
+<text x='101.8' y='384' text-anchor='middle' font-size='16' fill='#334155'>jan</text>
+<rect x='155.2' y='345.8' width='30.6' height='14.2' fill='#b8c4cc'/>
+<rect x='187.8' y='335.1' width='30.6' height='24.9' fill='#0891b2'/>
+<text x='203.1' y='329.1' text-anchor='middle' font-size='15' font-weight='600' fill='#0073A3'>44</text>
+<text x='186.8' y='384' text-anchor='middle' font-size='16' fill='#334155'>fev</text>
+<rect x='240.2' y='353.2' width='30.6' height='6.8' fill='#b8c4cc'/>
+<rect x='272.8' y='319.8' width='30.6' height='40.2' fill='#0891b2'/>
+<text x='288.1' y='313.8' text-anchor='middle' font-size='15' font-weight='600' fill='#0073A3'>71</text>
+<text x='271.8' y='384' text-anchor='middle' font-size='16' fill='#334155'>mar</text>
+<rect x='325.2' y='353.2' width='30.6' height='6.8' fill='#b8c4cc'/>
+<rect x='357.8' y='307.9' width='30.6' height='52.1' fill='#0891b2'/>
+<text x='373.1' y='301.9' text-anchor='middle' font-size='15' font-weight='600' fill='#0073A3'>92</text>
+<text x='356.8' y='384' text-anchor='middle' font-size='16' fill='#334155'>abr</text>
+<rect x='410.2' y='345.8' width='30.6' height='14.2' fill='#b8c4cc'/>
+<rect x='442.8' y='306.2' width='30.6' height='53.8' fill='#0891b2'/>
+<text x='458.1' y='300.2' text-anchor='middle' font-size='15' font-weight='600' fill='#0073A3'>95</text>
+<text x='441.8' y='384' text-anchor='middle' font-size='16' fill='#334155'>mai</text>
+<rect x='495.2' y='351.5' width='30.6' height='8.5' fill='#b8c4cc'/>
+<rect x='527.8' y='289.2' width='30.6' height='70.8' fill='#0891b2'/>
+<text x='543.1' y='283.2' text-anchor='middle' font-size='15' font-weight='600' fill='#0073A3'>125</text>
+<text x='526.8' y='384' text-anchor='middle' font-size='16' fill='#334155'>jun</text>
+<rect x='580.2' y='349.8' width='30.6' height='10.2' fill='#b8c4cc'/>
+<rect x='612.8' y='276.7' width='30.6' height='83.3' fill='#0891b2'/>
+<text x='628.1' y='270.7' text-anchor='middle' font-size='15' font-weight='600' fill='#0073A3'>147</text>
+<text x='611.8' y='384' text-anchor='middle' font-size='16' fill='#334155'>jul</text>
+<rect x='665.2' y='352.1' width='30.6' height='7.9' fill='#b8c4cc'/>
+<rect x='697.8' y='255.7' width='30.6' height='104.3' fill='#0891b2'/>
+<text x='713.1' y='249.7' text-anchor='middle' font-size='15' font-weight='600' fill='#0073A3'>184</text>
+<text x='696.8' y='384' text-anchor='middle' font-size='16' fill='#334155'>ago</text>
+<rect x='750.2' y='347.5' width='30.6' height='12.5' fill='#b8c4cc'/>
+<rect x='782.8' y='173.6' width='30.6' height='186.4' fill='#0891b2'/>
+<text x='798.1' y='167.6' text-anchor='middle' font-size='15' font-weight='600' fill='#0073A3'>329</text>
+<text x='781.8' y='384' text-anchor='middle' font-size='16' fill='#334155'>set</text>
+<rect x='835.2' y='343.6' width='30.6' height='16.4' fill='#b8c4cc'/>
+<rect x='867.8' y='105.6' width='30.6' height='254.4' fill='#0891b2'/>
+<text x='883.1' y='99.6' text-anchor='middle' font-size='15' font-weight='600' fill='#0073A3'>449</text>
+<text x='866.8' y='384' text-anchor='middle' font-size='16' fill='#334155'>out</text>
+<rect x='920.2' y='345.3' width='30.6' height='14.7' fill='#b8c4cc'/>
+<rect x='952.8' y='61.9' width='30.6' height='298.1' fill='#0891b2'/>
+<text x='968.1' y='55.9' text-anchor='middle' font-size='15' font-weight='600' fill='#0073A3'>526</text>
+<text x='951.8' y='384' text-anchor='middle' font-size='16' fill='#334155'>nov</text>
+<rect x='1005.2' y='345.3' width='30.6' height='14.7' fill='#b8c4cc'/>
+<rect x='1037.8' y='90.8' width='30.6' height='269.2' fill='#0891b2' fill-opacity='0.55'/>
+<text x='1053.1' y='84.8' text-anchor='middle' font-size='15' font-weight='600' fill='#0073A3'>475*</text>
+<text x='1036.8' y='384' text-anchor='middle' font-size='16' fill='#334155'>dez</text>
+<rect x='70' y='24' width='16' height='16' fill='#b8c4cc'/>
+<text x='92' y='38' font-size='16' fill='#334155'>2025</text>
+<rect x='150' y='24' width='16' height='16' fill='#0891b2'/>
+<text x='172' y='38' font-size='16' fill='#334155'>2026</text>
+<text x='60' y='418' font-size='14' fill='#64748b'>* dezembro parcial, até 16/12/2026. Fonte: paperswithlean.com/stat (artigos no arXiv com Lean, por mês de submissão).</text>
+</svg>
