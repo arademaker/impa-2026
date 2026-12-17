@@ -14,7 +14,9 @@ ferramentas de inteligência artificial podem sugerir definições e passos de
 uma demonstração — e como o Lean verifica a prova resultante.
 
 Este repositório contém os slides e os arquivos de demonstração usados nas
-aulas.
+aulas. Os slides compilados estão publicados em
+**[arademaker.github.io/impa-2026](https://arademaker.github.io/impa-2026/)**
+(atualizados pelo CI a cada push).
 
 ## Experimente sem instalar nada
 

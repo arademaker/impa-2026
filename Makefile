@@ -5,9 +5,10 @@ EXE := impa-2026
 
 all: slides
 
-# Escreve _slides/aula1/index.html e _slides/aula2/index.html.
+# Escreve _slides/aulaN/index.html e a página inicial _slides/index.html.
 slides:
 	lake exe $(EXE)
+	python3 scripts/pages_index.py
 
 # reveal.js precisa ser servido por HTTP; abrir o index.html do sistema de
 # arquivos deixa os assets inacessíveis. `verso-serve` é o servidor de
